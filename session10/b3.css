@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    background-color: #ffffff;
+    width: 1200px;
+
+}
+.food_name {
+    text-align: center;
+    margin: 20px;
+}
+img{
+    width: 250px;
+    height: 150px;
+    border-radius: 16px;
+}

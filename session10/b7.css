@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header {
+    display: flex;  
+    justify-content: center;
+    align-items: center;
+    width: 1920px;
+    height: 600px;
+    background-image: url(./images/dat_ban.png);
+    color: #fff;
+
+}
+h1{
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 60px;
+
+}
+h1+p{
+    font-weight: 400;
+    font-size: 22.7px;
+    text-align: center;
+    margin-top: 21px;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.Reservation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+    width: 1400px;
+    height: 750px;
+    flex-wrap: wrap;
+    
+    
+}
+.service {
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+
+}
+.service:nth-child(1){
+    background-image: url(./images/khong_gian_chinh.jpg);
+    background-size: 300px 300px;
+    
+}
+.service:nth-child(2){
+    background-image:  url(./images/ban_tiec_tinh_te.jpg );
+    background-size: 300px 300px;
+}
+.service:nth-child(3){
+    background-image: url(./images/mon_an_nghe_thuat.jpg);
+    background-size: 300px 300px;
+}
+.service:nth-child(4){
+    background-image: url(./images/mon_chinh_cao_cap.png);
+    background-size: 300px 300px;
+}
+.service:nth-child(5){
+    background-image: url(./images/ban_an_lang_man.jpg);
+    background-size: 300px 300px;
+}
+.service:nth-child(6){
+    background-image: url(./images/bep_mo_hien_dai.jpg);
+    background-size: 300px 300px;
+}
+.service:nth-child(7){
+    background-image: url(./images/mon_trang_mieng_tinh_te.png);
+    background-size: 300px 300px;
+}
+.content {
+    color: #c2b7b7;
+    width: 300px;
+    height: 133px;
+    padding: 167px 40px;
+    padding-bottom: 40px;
+}
+.form {
+    width: 1920px;
+    height: 481.8900146484375px;
+    background-color: #8B0000;
+    color: #fff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+.form p{
+    margin-top: 30px;
+    margin-bottom: 0;
+}
+.input{
+    width: 1000px;
+    height: 125.89px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    flex-wrap: wrap;
+    margin:0 20px;
+    
+}
+input{
+    width: 300px;
+    height: 50px;
+    padding: 10px;
+    border-radius: 10px;
+}
+button{
+    width: 301.94px;
+    height: 53px;
+    color: #8B0000;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 20px;
+    border: 0;
+
+}
+.footer{
+    width: 1920px;
+    height: 98px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #dddddd;
+    background-color: #1E1E1E;
+
+}
